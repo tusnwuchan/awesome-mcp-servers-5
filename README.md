@@ -313,6 +313,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[BGG MCP](https://github.com/kkjdaniel/bgg-mcp)** - BGG MCP enables AI tools to interact with the BoardGameGeek API.
 - **[BigQuery](https://github.com/LucasHild/mcp-server-bigquery)** (by LucasHild) - BigQuery database integration with schema inspection and query capabilities
 - **[BigQuery](https://github.com/ergut/mcp-bigquery-server)** (by ergut) - Server implementation for Google BigQuery integration that enables direct BigQuery database access and querying capabilities
+- **[Boran Compliance MCP](https://github.com/szboran-consulting/boran-compliance-mcp)** - Zero-auth remote Streamable HTTP MCP server (`https://www.szboran.cn/mcp`) with 13 read-only tools for live EU VIES VAT, EU EOS & UK HMRC EORI batch verification, France ADEME SYDEREP EPR, 2027 EU Battery Passport (`(EU) 2023/1542`), EU GPSR 5-language labels, and France SIREN company checks.
 - **[Binary Ninja](https://github.com/fosdickio/binary_ninja_mcp)** - A Binary Ninja plugin, MCP server, and bridge that seamlessly integrates [Binary Ninja](https://binary.ninja) with your favorite MCP client.
 - **[Bing Webmaster Tools](https://github.com/isiahw1/mcp-server-bing-webmaster)** - MCP server for Bing Webmaster Tools API integration providing access to search analytics, site management, URL submission, and SEO insights
 - **[Bluesky](https://github.com/keturiosakys/bluesky-context-server)** - integrates with Bluesky API to query and search feeds and posts.
